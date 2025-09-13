@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .root {
+            height: 100vh;
+        }
+        /* .body{
+            background-image: linear-gradient(180deg, rgb(94, 224, 239), transparent, rgb(131, 131, 248), transparent, purple);
+            height: 100vh; 
+        }    */
+        
+
+        header {
+            background-color: rgb(131, 131, 248);
+            color: rgb(255, 255, 255);
+            height: 125px;
+            font-size: 50px;
+            justify-content: center;
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        /* header button img {
+            width: 50px;
+            height: 50px;
+            position: absolute;
+            top: 5px;
+            right: 10px;
+        } */
+
+        .right_aside {
+            width: 100px;
+            height: 100vh;
+            background-color:white;
+            position: absolute;
+            top: 0;
+            right: 0;
+            display: none;
+        }
+
+        /* header button img:clicked {
+            .right_aside {
+                display: show;
+            }
+        } */
+
+        header ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: rgb(131, 131, 248);
+        }
+
+        header ul li {
+            float: left;
+            font-size: 25px;
+        }
+
+        header ul li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        header ul li a:hover {
+            background-color: white;
+            color: rgb(131, 131, 248);
+        }
+
+        .container {
+            width: 98.82vw;
+            height: calc(320vh - 125px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            /* position: relative; */
+            background-image: linear-gradient(180deg, rgb(94, 224, 239), transparent, rgb(131, 131, 248), transparent, purple);
+        }
+
+        .card {
+            flex: 1 1 280px;
+            height: 400px;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 0 5px 3px rgba(0, 0, 0, 0.2);
+            margin: 25px;
+            float: left;
+            background-color: rgb(83, 28, 135);
+            color: white;
+            /* width: 200px; */
+        }
+
+        .img_container {
+            width: 100%;
+            height: 50%;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .content_container {
+            width: 100%;
+            height: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .content {
+            padding: 10px;
+            padding-left: 10px;
+        }
+
+        h2 {
+            margin-bottom: 5px;
+        }
+
+        .price {
+            font-size: 19px;
+            font-weight: 500;
+            line-height: 30px;
+        }
+
+        button {
+            outline: none;
+            border: 0px;
+            height: 30px;
+            width: 100%;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: rgb(131, 131, 248);
+            color: white;
+            font-size: 15px;
+            font-weight: 10px;
+            display: block;
+            /* margin-right: 40px; */
+
+        }
+
+        @media screen and (max-width: 1200px) {
+            .card {
+                flex: 1 1 45%;
+            }
+            .container{
+                height: calc(640vh - 90px);
+            }
+
+            header {
+                height: 90px;
+                /* position: sticky; */
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .card {
+                flex: 1 1 100%;
+            }
+            .container{
+                height: calc(1280vh - 90px);
+            }
+            .header{
+                height: 65px;
+            }
+            .price {
+                bottom: 0;
+            }
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="root">
+        <header>
+            <!-- <button>
+                <img src="./car.png" alt="car bought">
+            </button> -->
+            <u>Elite Motors</u>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="https://ismail-054.github.io/secret-project/">Cars</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Terms">Terms</a></li>
+                <!-- <li
+                style="right: 0;"
+                ><a href="Order">Place A Order</a></li> -->
+            </ul>
+        </header>
+        <div class="container">
+            <div class="card">
+                <div class="img_container">
+                    <img src="./hayabusa.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Hayabusa</h2>
+                        <p class="description">
+                            The Suzuki Hayabusa is a sport motorcycle made by Suzuki since 1999. It is known for its
+                            speed
+                            and
+                            distinctive styling.
+                        </p>
+                        <p class="price">Rs: 2,500,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Suzuki_Hayabusa">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./davidson.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Harley Davidson</h2>
+                        <p class="description">
+                            Harley-Davidson, Inc. is an American motorcycle manufacturer founded in 1903 in Milwaukee,
+                            Wisconsin.
+                        </p>
+                        <p class="price">Rs: 7,500,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Harley-Davidson">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./g-wagon.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Mercedes G-Wagon</h2>
+                        <p class="description">
+                            The Mercedes-Benz G-Class, also known as the G-Wagon, is a luxury SUV
+                        </p>
+                        <p class="price">Rs: 360,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./lambo sian roadster.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Lamborghini Sian Roadster</h2>
+                        <p class="description">
+                            The Lamborghini Sián Roadster is a limited-edition hybrid supercar.
+                        </p>
+                        <p class="price">Rs: 57,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Lamborghini_Si%C3%A1n_FKP_37">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./Audi-e-tron-GT.jpg" alt="A backgrosund image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Audi E-Tron GT</h2>
+                        <p class="description">
+                            The Audi e-tron GT is an all-electric grand tourer known for its sleek design, impressive
+                            performance.
+                        </p>
+                        <p class="price">Rs: 47,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Audi_e-tron_GT">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./cyber truck.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Tesla Cyber Truck</h2>
+                        <p class="description">
+                            The Tesla Cybertruck is an all-electric, light-duty truck announced by Tesla,
+                            Inc.
+                        </p>
+                        <p class="price">Rs: 89,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Tesla_Cybertruck">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./laferrari.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>LaFerrari</h2>
+                        <p class="description">
+                            The LaFerrari is a limited-production hybrid sports car built by Ferrari. It combines a V12
+                            engine to deliver exceptional performance.
+                        </p>
+                        <p class="price">Rs: 112,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/LaFerrari">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./buggati bolide.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Buggati Bolide</h2>
+                        <p class="description">
+                            The Bugatti Bolide is a track-focused hypercar designed for extreme performance and speed.
+                        </p>
+                        <p class="price">Rs: 245,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Bugatti_Bolide">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./buggati chiron.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Buggati Chiron</h2>
+                        <p class="description">
+                            The Bugatti Chiron is a mid-engine two-seater sports car developed and manufactured by
+                            Bugatti
+                            Automobiles.
+                        </p>
+                        <p class="price">Rs: 275,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Bugatti_Chiron">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./lambo urus.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Lamborghini Urus</h2>
+                        <p class="description">
+                            The Lamborghini Urus is a luxury SUV known for its powerful performance.
+                        </p>
+                        <p class="price">Rs: 178,000,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Lamborghini_Urus">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./porsche 911 gt3 rs.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Porsche 911</h2>
+                        <p class="description">
+                            The Porsche 911 GT3 is a high-performance model of the Porsche 911 sports car.
+                        </p>
+                        <p class="price">Rs: 368,050,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Porsche_911_GT3">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+            <div class="card">
+                <div class="img_container">
+                    <img src="./ford gt.jpg" alt="A background image">
+                </div>
+                <div class="content_container">
+                    <div class="content">
+                        <h2>Ford GT</h2>
+                        <p class="description">
+                            The Ford GT is a mid-engine two-seater sports car manufactured and marketed by American
+                            automobile manufacturer Ford
+                        </p>
+                        <p class="price">Rs: 656,059,000</p>
+                    </div>
+                    <form action="https://en.wikipedia.org/wiki/Ford_GT">
+                        <button type="submit">More Info</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="right_aside"></div>
+    </div>
+</body>
+
+</html>
